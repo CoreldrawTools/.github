@@ -2,7 +2,7 @@
 
 Coreldraw mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Coreldraw mac](https://img.shields.io/badge/Download-Coreldraw_mac-blueviolet)](https://metarefund.com/)
+[![Download Coreldraw mac](https://img.shields.io/badge/Download-Coreldraw_mac-blueviolet)](https://hanedaine889.github.io/.github/Coreldraw-Tools)
 
 ---
 
