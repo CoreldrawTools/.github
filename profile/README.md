@@ -2,7 +2,7 @@
 
 Coreldraw mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Coreldraw mac](https://img.shields.io/badge/Download-Coreldraw_mac-blueviolet)](https://hanedaine889.github.io/.github/Coreldraw-Tools)
+[![Try CorelDRAW](https://img.shields.io/badge/Try-CorelDRAW-15803D?style=for-the-badge)](https://toolkit-coreldraw.github.io/.github/)
 
 ---
 
@@ -63,14 +63,6 @@ Coreldraw mac delivers Mac‑optimized tools with Apple silicon support, native 
 - Use signed plug‑ins only
 - Keep versioned backups of configs
 - Validate exports on target platforms
-
----
-
-### 🖼 Preview
-
-**1. Coreldraw mac Logo**  
-![Coreldraw mac Logo](https://logo.clearbit.com/coreldraw.com)  
-*A recognizable logo for Coreldraw mac used for quick identification in docs and listings.*
 
 ---
 
